@@ -1,0 +1,360 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1100" aria-hidden="true">
+  <defs>
+    <!-- Cosmic glow behind -->
+    <radialGradient id="cosmic" cx="0.5" cy="0.45" r="0.8">
+      <stop offset="0" stop-color="#ffd34d" stop-opacity="1"/>
+      <stop offset="0.2" stop-color="#ffb340" stop-opacity="0.85"/>
+      <stop offset="0.5" stop-color="#d35400" stop-opacity="0.6"/>
+      <stop offset="0.85" stop-color="#6b1f1f" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#1a0e08" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Skin: warm saffron gradient -->
+    <radialGradient id="skin" cx="0.4" cy="0.3" r="0.8">
+      <stop offset="0" stop-color="#ffb964"/>
+      <stop offset="0.4" stop-color="#f5a623"/>
+      <stop offset="0.85" stop-color="#d35400"/>
+      <stop offset="1" stop-color="#8b3a14"/>
+    </radialGradient>
+    <radialGradient id="skinDark" cx="0.5" cy="0.5" r="0.6">
+      <stop offset="0" stop-color="#d35400"/>
+      <stop offset="1" stop-color="#6b2a10"/>
+    </radialGradient>
+
+    <!-- Crown gold -->
+    <linearGradient id="crownGold" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#ffe680"/>
+      <stop offset="0.25" stop-color="#ffd34d"/>
+      <stop offset="0.5" stop-color="#c9a04a"/>
+      <stop offset="0.85" stop-color="#8b6f1f"/>
+      <stop offset="1" stop-color="#5c4a14"/>
+    </linearGradient>
+    <linearGradient id="crownInner" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#ffd34d"/>
+      <stop offset="1" stop-color="#c9a04a"/>
+    </linearGradient>
+
+    <!-- Throne maroon -->
+    <linearGradient id="throne" x1="0.5" x2="0.5" y1="0" y2="1">
+      <stop offset="0" stop-color="#8b3a14"/>
+      <stop offset="0.4" stop-color="#6b1f1f"/>
+      <stop offset="1" stop-color="#3a0808"/>
+    </linearGradient>
+
+    <!-- Dhoti orange -->
+    <linearGradient id="dhoti" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#ffb340"/>
+      <stop offset="0.5" stop-color="#e8782c"/>
+      <stop offset="1" stop-color="#a83d10"/>
+    </linearGradient>
+
+    <!-- Garland -->
+    <radialGradient id="petal" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#fff8dc"/>
+      <stop offset="0.5" stop-color="#ffd34d"/>
+      <stop offset="1" stop-color="#d35400"/>
+    </radialGradient>
+    <radialGradient id="petalDark" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffd34d"/>
+      <stop offset="1" stop-color="#6b1f1f"/>
+    </radialGradient>
+
+    <!-- Tilak / marking gradient -->
+    <linearGradient id="tilak" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset="0.5" stop-color="#ffd34d"/>
+      <stop offset="1" stop-color="#d35400"/>
+    </linearGradient>
+
+    <!-- Pattern: ornate gold rangoli dots -->
+    <pattern id="rangoli" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="10" r="1.8" fill="#ffd34d" opacity="0.5"/>
+    </pattern>
+  </defs>
+
+  <!-- Background cosmic glow -->
+  <rect width="800" height="1100" fill="url(#cosmic)"/>
+
+  <!-- Distant decorative pillars (pandal) -->
+  <g opacity="0.5">
+    <rect x="40" y="200" width="40" height="900" fill="url(#crownGold)" opacity="0.4"/>
+    <rect x="720" y="200" width="40" height="900" fill="url(#crownGold)" opacity="0.4"/>
+    <path d="M40 200 Q 60 180 80 200" stroke="#ffd34d" stroke-width="3" fill="none" opacity="0.7"/>
+    <path d="M720 200 Q 740 180 760 200" stroke="#ffd34d" stroke-width="3" fill="none" opacity="0.7"/>
+  </g>
+
+  <!-- Ornate throne back (multi-tier) -->
+  <path d="M120 1100 L 120 380 Q 120 200 240 160 Q 320 130 400 130 Q 480 130 560 160 Q 680 200 680 380 L 680 1100 Z" fill="url(#throne)"/>
+  <path d="M140 1100 L 140 400 Q 140 220 250 185 Q 325 160 400 160 Q 475 160 550 185 Q 660 220 660 400 L 660 1100 Z" fill="#4a0e0e"/>
+
+  <!-- Throne ornament arches behind head -->
+  <g fill="url(#crownGold)" opacity="0.95">
+    <path d="M180 400 Q 180 230 320 200 Q 400 185 480 200 Q 620 230 620 400" fill="none" stroke="url(#crownGold)" stroke-width="8"/>
+    <path d="M200 410 Q 200 250 330 220 Q 400 208 470 220 Q 600 250 600 410" fill="none" stroke="url(#crownGold)" stroke-width="3" opacity="0.7"/>
+  </g>
+
+  <!-- Halo radial gold spikes -->
+  <g transform="translate(400 360)">
+    <g fill="url(#crownGold)" opacity="0.75">
+      <polygon points="0,-220 -6,-180 6,-180"/>
+      <polygon points="0,-220 -6,-180 6,-180" transform="rotate(20)"/>
+      <polygon points="0,-220 -6,-180 6,-180" transform="rotate(-20)"/>
+      <polygon points="0,-220 -6,-180 6,-180" transform="rotate(40)"/>
+      <polygon points="0,-220 -6,-180 6,-180" transform="rotate(-40)"/>
+      <polygon points="0,-220 -6,-180 6,-180" transform="rotate(60)"/>
+      <polygon points="0,-220 -6,-180 6,-180" transform="rotate(-60)"/>
+      <polygon points="0,-220 -6,-180 6,-180" transform="rotate(80)"/>
+      <polygon points="0,-220 -6,-180 6,-180" transform="rotate(-80)"/>
+      <polygon points="0,-220 -6,-180 6,-180" transform="rotate(100)"/>
+      <polygon points="0,-220 -6,-180 6,-180" transform="rotate(-100)"/>
+    </g>
+    <circle cx="0" cy="0" r="200" fill="none" stroke="url(#crownGold)" stroke-width="2" opacity="0.6"/>
+  </g>
+
+  <!-- CROWN (multi-tier mukut) -->
+  <g transform="translate(400 0)">
+    <!-- Base ring of crown -->
+    <ellipse cx="0" cy="245" rx="130" ry="22" fill="url(#crownGold)"/>
+    <ellipse cx="0" cy="245" rx="110" ry="14" fill="#c9a04a"/>
+
+    <!-- Crown peaks - row 1 (lower) -->
+    <g fill="url(#crownGold)">
+      <path d="M -110 245 L -100 195 L -85 245 Z"/>
+      <path d="M -85 245 L -65 175 L -45 245 Z"/>
+      <path d="M -45 245 L -22 160 L 0 245 Z"/>
+      <path d="M 0 245 L 22 160 L 45 245 Z"/>
+      <path d="M 45 245 L 65 175 L 85 245 Z"/>
+      <path d="M 85 245 L 100 195 L 110 245 Z"/>
+    </g>
+    <!-- Jewel in each peak -->
+    <g fill="#d35400">
+      <circle cx="-100" cy="210" r="4"/>
+      <circle cx="-65" cy="195" r="4"/>
+      <circle cx="-22" cy="180" r="5"/>
+      <circle cx="22" cy="180" r="5"/>
+      <circle cx="65" cy="195" r="4"/>
+      <circle cx="100" cy="210" r="4"/>
+    </g>
+
+    <!-- Top finial -->
+    <path d="M -8 165 L 0 100 L 8 165 Z" fill="url(#crownGold)"/>
+    <circle cx="0" cy="100" r="10" fill="#ffd34d"/>
+    <circle cx="0" cy="100" r="5" fill="#d35400"/>
+
+    <!-- Side jewels dangling -->
+    <circle cx="-128" cy="260" r="6" fill="#ffd34d"/>
+    <circle cx="128" cy="260" r="6" fill="#ffd34d"/>
+
+    <!-- Forehead band -->
+    <rect x="-130" y="240" width="260" height="14" fill="url(#crownInner)" rx="3"/>
+    <g fill="#d35400">
+      <circle cx="-100" cy="247" r="3"/>
+      <circle cx="-60" cy="247" r="3"/>
+      <circle cx="-20" cy="247" r="3"/>
+      <circle cx="20" cy="247" r="3"/>
+      <circle cx="60" cy="247" r="3"/>
+      <circle cx="100" cy="247" r="3"/>
+    </g>
+  </g>
+
+  <!-- HEAD -->
+  <ellipse cx="400" cy="350" rx="125" ry="105" fill="url(#skin)"/>
+
+  <!-- Forehead Tilak (red & saffron mark) -->
+  <path d="M 388 285 L 400 250 L 412 285 Z" fill="url(#tilak)"/>
+  <circle cx="400" cy="280" r="6" fill="#d35400"/>
+
+  <!-- EARS (large, Ganesh-style) -->
+  <g>
+    <!-- Left ear -->
+    <path d="M 285 340 Q 230 290 235 360 Q 240 430 295 415 Q 305 380 285 340 Z" fill="url(#skin)"/>
+    <path d="M 280 360 Q 255 340 260 375 Q 270 400 290 395" fill="#c9530a" opacity="0.6"/>
+    <!-- Ear jewels -->
+    <circle cx="245" cy="420" r="14" fill="url(#crownGold)"/>
+    <circle cx="245" cy="420" r="7" fill="#d35400"/>
+
+    <!-- Right ear -->
+    <path d="M 515 340 Q 570 290 565 360 Q 560 430 505 415 Q 495 380 515 340 Z" fill="url(#skin)"/>
+    <path d="M 520 360 Q 545 340 540 375 Q 530 400 510 395" fill="#c9530a" opacity="0.6"/>
+    <!-- Ear jewels -->
+    <circle cx="555" cy="420" r="14" fill="url(#crownGold)"/>
+    <circle cx="555" cy="420" r="7" fill="#d35400"/>
+  </g>
+
+  <!-- EYES (closed, peaceful, with eyelid line — Lalbaugcha Raja's calm signature look) -->
+  <g>
+    <!-- Left eye -->
+    <path d="M 348 320 Q 365 312 382 320" stroke="#1a0e08" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <path d="M 348 320 Q 365 330 382 320" fill="#fff8dc" stroke="#1a0e08" stroke-width="2"/>
+    <ellipse cx="367" cy="324" rx="4" ry="3" fill="#1a0e08"/>
+    <!-- Right eye -->
+    <path d="M 418 320 Q 435 312 452 320" stroke="#1a0e08" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <path d="M 418 320 Q 435 330 452 320" fill="#fff8dc" stroke="#1a0e08" stroke-width="2"/>
+    <ellipse cx="437" cy="324" rx="4" ry="3" fill="#1a0e08"/>
+    <!-- Eyebrows -->
+    <path d="M 345 305 Q 365 297 385 305" stroke="#4a0e0e" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <path d="M 415 305 Q 435 297 455 305" stroke="#4a0e0e" stroke-width="3" fill="none" stroke-linecap="round"/>
+  </g>
+
+  <!-- TRUNK (curving to the right — Lalbaugcha Raja signature pose) -->
+  <path d="M 400 410
+    Q 380 460 410 490
+    Q 460 510 440 550
+    Q 410 575 450 595
+    Q 490 605 470 640
+    Q 445 660 480 680"
+    stroke="url(#skin)" stroke-width="58" fill="none" stroke-linecap="round"/>
+  <!-- Trunk inner shadow -->
+  <path d="M 400 415
+    Q 385 462 412 485
+    Q 458 504 437 547
+    Q 408 572 446 593
+    Q 484 603 468 638
+    Q 443 660 475 678"
+    stroke="#c9530a" stroke-width="14" fill="none" stroke-linecap="round" opacity="0.6"/>
+  <!-- Trunk rings -->
+  <g stroke="#8b3a14" stroke-width="2" fill="none" opacity="0.5">
+    <path d="M 392 442 Q 408 442 420 458"/>
+    <path d="M 425 500 Q 446 500 450 524"/>
+    <path d="M 444 580 Q 470 580 478 612"/>
+  </g>
+  <!-- Trunk tip with modak -->
+  <circle cx="488" cy="685" r="14" fill="url(#crownGold)"/>
+  <circle cx="488" cy="685" r="8" fill="#d35400"/>
+
+  <!-- MOUTH (small, gentle smile) -->
+  <path d="M 388 405 Q 400 412 412 405" stroke="#4a0e0e" stroke-width="2" fill="none" stroke-linecap="round"/>
+
+  <!-- NECK GARLANDS - first row (white/yellow flowers) -->
+  <g>
+    <path d="M 280 470 Q 400 510 520 470" stroke="#3a5028" stroke-width="2" fill="none"/>
+    <circle cx="285" cy="476" r="10" fill="url(#petal)"/>
+    <circle cx="315" cy="488" r="10" fill="url(#petal)"/>
+    <circle cx="345" cy="497" r="11" fill="url(#petal)"/>
+    <circle cx="375" cy="503" r="11" fill="url(#petal)"/>
+    <circle cx="405" cy="505" r="11" fill="url(#petal)"/>
+    <circle cx="435" cy="503" r="11" fill="url(#petal)"/>
+    <circle cx="465" cy="497" r="11" fill="url(#petal)"/>
+    <circle cx="495" cy="488" r="10" fill="url(#petal)"/>
+    <circle cx="515" cy="476" r="10" fill="url(#petal)"/>
+  </g>
+  <!-- Second garland row (orange marigolds) -->
+  <g>
+    <path d="M 260 510 Q 400 580 540 510" stroke="#3a5028" stroke-width="2" fill="none"/>
+    <circle cx="270" cy="520" r="13" fill="url(#petalDark)"/>
+    <circle cx="310" cy="544" r="13" fill="url(#petalDark)"/>
+    <circle cx="350" cy="562" r="14" fill="url(#petalDark)"/>
+    <circle cx="395" cy="572" r="14" fill="url(#petalDark)"/>
+    <circle cx="440" cy="568" r="14" fill="url(#petalDark)"/>
+    <circle cx="485" cy="558" r="13" fill="url(#petalDark)"/>
+    <circle cx="525" cy="538" r="13" fill="url(#petalDark)"/>
+    <circle cx="540" cy="518" r="13" fill="url(#petalDark)"/>
+  </g>
+  <!-- Long pendant garland -->
+  <g>
+    <line x1="400" y1="510" x2="400" y2="780" stroke="#3a5028" stroke-width="2"/>
+    <circle cx="400" cy="540" r="9" fill="url(#petal)"/>
+    <circle cx="400" cy="580" r="10" fill="url(#petalDark)"/>
+    <circle cx="400" cy="620" r="9" fill="url(#petal)"/>
+    <circle cx="400" cy="660" r="10" fill="url(#petalDark)"/>
+    <circle cx="400" cy="700" r="9" fill="url(#petal)"/>
+    <circle cx="400" cy="740" r="11" fill="url(#petalDark)"/>
+    <circle cx="400" cy="780" r="9" fill="url(#petal)"/>
+  </g>
+
+  <!-- BODY / BELLY (the iconic Ganesh belly) -->
+  <ellipse cx="400" cy="780" rx="195" ry="170" fill="url(#skin)"/>
+  <!-- Belly shadow -->
+  <ellipse cx="400" cy="800" rx="165" ry="130" fill="none" stroke="#c9530a" stroke-width="3" opacity="0.3"/>
+
+  <!-- Belly button / navel -->
+  <circle cx="400" cy="820" r="8" fill="#8b3a14"/>
+
+  <!-- Sacred thread (janeu) -->
+  <path d="M 270 640 Q 400 720 530 640" stroke="#fff8dc" stroke-width="3" fill="none" opacity="0.9"/>
+
+  <!-- HANDS (four arms) -->
+  <!-- Upper left arm (holding lotus) -->
+  <ellipse cx="220" cy="620" rx="35" ry="55" fill="url(#skin)" transform="rotate(-25 220 620)"/>
+  <g transform="translate(190 580)">
+    <ellipse cx="0" cy="-15" rx="8" ry="18" fill="url(#petal)"/>
+    <ellipse cx="-15" cy="-5" rx="18" ry="8" fill="url(#petal)"/>
+    <ellipse cx="15" cy="-5" rx="18" ry="8" fill="url(#petal)"/>
+    <ellipse cx="0" cy="10" rx="8" ry="18" fill="url(#petal)"/>
+    <circle cx="0" cy="0" r="6" fill="#fff8dc"/>
+  </g>
+
+  <!-- Upper right arm (holding axe/parashu) -->
+  <ellipse cx="580" cy="620" rx="35" ry="55" fill="url(#skin)" transform="rotate(25 580 620)"/>
+  <g transform="translate(610 590)">
+    <rect x="-3" y="-30" width="6" height="50" fill="#8b6f1f"/>
+    <path d="M -3 -32 L 18 -42 L 18 -22 L -3 -18 Z" fill="url(#crownGold)"/>
+  </g>
+
+  <!-- Lower left arm (giving blessing — abhaya mudra) -->
+  <ellipse cx="240" cy="800" rx="40" ry="60" fill="url(#skin)" transform="rotate(-15 240 800)"/>
+  <g transform="translate(195 800)">
+    <circle cx="0" cy="0" r="22" fill="url(#skin)"/>
+    <path d="M -8 -12 Q -10 0 -8 12 M -2 -15 Q -4 0 -2 15 M 4 -15 Q 6 0 4 15 M 10 -12 Q 12 0 10 12" stroke="#c9530a" stroke-width="2" fill="none"/>
+  </g>
+
+  <!-- Lower right arm (holding modak bowl) -->
+  <ellipse cx="560" cy="800" rx="40" ry="60" fill="url(#skin)" transform="rotate(15 560 800)"/>
+  <g transform="translate(615 815)">
+    <ellipse cx="0" cy="0" rx="30" ry="14" fill="url(#crownGold)"/>
+    <ellipse cx="0" cy="-3" rx="26" ry="10" fill="#c9a04a"/>
+    <!-- Modak on top -->
+    <path d="M -10 -10 Q 0 -28 10 -10 Z" fill="#fff8dc"/>
+    <path d="M -8 -8 Q 0 -22 8 -8 Z" fill="#ffe680"/>
+  </g>
+
+  <!-- Chest jewel / haar -->
+  <g>
+    <circle cx="400" cy="640" r="22" fill="url(#crownGold)"/>
+    <circle cx="400" cy="640" r="14" fill="#d35400"/>
+    <circle cx="400" cy="640" r="6" fill="#ffd34d"/>
+  </g>
+
+  <!-- DHOTI (orange-saffron lower garment) -->
+  <path d="M 230 920 Q 400 980 570 920 L 590 1100 L 210 1100 Z" fill="url(#dhoti)"/>
+  <!-- Dhoti gold border at hem -->
+  <rect x="210" y="1075" width="380" height="25" fill="url(#crownGold)"/>
+  <g fill="#d35400">
+    <circle cx="240" cy="1088" r="3"/>
+    <circle cx="280" cy="1088" r="3"/>
+    <circle cx="320" cy="1088" r="3"/>
+    <circle cx="360" cy="1088" r="3"/>
+    <circle cx="400" cy="1088" r="3"/>
+    <circle cx="440" cy="1088" r="3"/>
+    <circle cx="480" cy="1088" r="3"/>
+    <circle cx="520" cy="1088" r="3"/>
+    <circle cx="560" cy="1088" r="3"/>
+  </g>
+  <!-- Dhoti folds -->
+  <g stroke="#a83d10" stroke-width="2" fill="none" opacity="0.5">
+    <path d="M 300 950 L 290 1075"/>
+    <path d="M 360 970 L 355 1075"/>
+    <path d="M 440 970 L 445 1075"/>
+    <path d="M 500 950 L 510 1075"/>
+  </g>
+
+  <!-- Sash/uparna across body -->
+  <path d="M 260 660 L 540 720 L 530 780 L 250 720 Z" fill="url(#crownGold)" opacity="0.85"/>
+  <g fill="#d35400" opacity="0.7">
+    <circle cx="290" cy="700" r="3"/>
+    <circle cx="340" cy="710" r="3"/>
+    <circle cx="400" cy="722" r="3"/>
+    <circle cx="460" cy="732" r="3"/>
+    <circle cx="510" cy="742" r="3"/>
+  </g>
+
+  <!-- Foreground crowd silhouette (heads at base) -->
+  <g fill="#1a0e08" opacity="0.6">
+    <ellipse cx="100" cy="1100" rx="40" ry="20"/>
+    <ellipse cx="180" cy="1100" rx="40" ry="22"/>
+    <ellipse cx="260" cy="1100" rx="40" ry="18"/>
+    <ellipse cx="540" cy="1100" rx="40" ry="20"/>
+    <ellipse cx="620" cy="1100" rx="40" ry="22"/>
+    <ellipse cx="700" cy="1100" rx="40" ry="18"/>
+  </g>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" aria-hidden="true">
+  <defs>
+    <linearGradient id="medBg" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#fdf6e8"/>
+      <stop offset="1" stop-color="#f6ead0"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#medBg)"/>
+
+  <!-- Hospital corridor -->
+  <rect y="700" width="800" height="300" fill="#e8782c" opacity="0.2"/>
+  <line x1="0" y1="700" x2="800" y2="700" stroke="#c9a04a" stroke-width="3"/>
+
+  <!-- Heart / care icon -->
+  <g transform="translate(400 350)">
+    <path d="M 0 -50 C -60 -110 -150 -50 -150 30 C -150 100 -50 160 0 200 C 50 160 150 100 150 30 C 150 -50 60 -110 0 -50 Z" fill="#d35400"/>
+    <!-- Cross inside -->
+    <rect x="-15" y="-30" width="30" height="120" fill="#fff8dc"/>
+    <rect x="-50" y="5" width="100" height="30" fill="#fff8dc"/>
+  </g>
+
+  <!-- Decorative arches -->
+  <g fill="none" stroke="#c9a04a" stroke-width="3" opacity="0.6">
+    <path d="M 100 600 Q 100 500 200 500 L 600 500 Q 700 500 700 600"/>
+  </g>
+
+  <!-- Title text -->
+  <text x="400" y="800" font-family="Cormorant Garamond, serif" font-size="48" fill="#6b1f1f" text-anchor="middle" font-style="italic">15+ years</text>
+  <text x="400" y="850" font-family="Inter, sans-serif" font-size="22" fill="#8b3a14" text-anchor="middle">Dialysis Centre</text>
+  <text x="400" y="890" font-family="Tiro Devanagari Marathi, serif" font-size="20" fill="#d35400" text-anchor="middle">सेवा हीच पूजा</text>
+</svg>

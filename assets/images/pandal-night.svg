@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" aria-hidden="true">
+  <defs>
+    <radialGradient id="nightSky" cx="0.5" cy="0.3" r="1">
+      <stop offset="0" stop-color="#6b1f1f"/>
+      <stop offset="0.5" stop-color="#3a0808"/>
+      <stop offset="1" stop-color="#1a0e08"/>
+    </radialGradient>
+    <linearGradient id="pandalGold" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#ffd34d"/>
+      <stop offset="0.5" stop-color="#c9a04a"/>
+      <stop offset="1" stop-color="#8b6f1f"/>
+    </linearGradient>
+    <linearGradient id="pandalRed" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#8b3a14"/>
+      <stop offset="1" stop-color="#4a0e0e"/>
+    </linearGradient>
+    <radialGradient id="bulbGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#fff8dc" stop-opacity="1"/>
+      <stop offset="0.5" stop-color="#ffd34d" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#ffd34d" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#nightSky)"/>
+
+  <!-- Stars -->
+  <g fill="#ffd34d" opacity="0.6">
+    <circle cx="80" cy="60" r="1.5"/>
+    <circle cx="200" cy="40" r="1"/>
+    <circle cx="340" cy="80" r="1.2"/>
+    <circle cx="500" cy="50" r="1"/>
+    <circle cx="640" cy="70" r="1.4"/>
+    <circle cx="730" cy="30" r="1"/>
+    <circle cx="120" cy="120" r="0.8"/>
+    <circle cx="450" cy="150" r="0.9"/>
+  </g>
+
+  <!-- Distant building silhouettes -->
+  <g fill="#1a0e08" opacity="0.85">
+    <rect x="0" y="650" width="80" height="350"/>
+    <rect x="80" y="600" width="100" height="400"/>
+    <rect x="620" y="620" width="100" height="380"/>
+    <rect x="720" y="660" width="80" height="340"/>
+  </g>
+
+  <!-- Pandal main structure -->
+  <g>
+    <!-- Outer frame -->
+    <path d="M 100 850 L 100 350 Q 100 250 200 200 L 600 200 Q 700 250 700 350 L 700 850 Z" fill="url(#pandalRed)" opacity="0.95"/>
+
+    <!-- Layered tiers (eight-floor decoration feeling) -->
+    <path d="M 130 850 L 130 380 Q 130 290 220 240 L 580 240 Q 670 290 670 380 L 670 850 Z" fill="#6b1f1f"/>
+    <path d="M 160 850 L 160 410 Q 160 320 240 280 L 560 280 Q 640 320 640 410 L 640 850 Z" fill="#4a0e0e"/>
+
+    <!-- Gold trim layers -->
+    <g fill="none" stroke="url(#pandalGold)" stroke-width="4">
+      <path d="M 100 350 Q 100 250 200 200 L 600 200 Q 700 250 700 350"/>
+      <path d="M 130 380 Q 130 290 220 240 L 580 240 Q 670 290 670 380"/>
+      <path d="M 160 410 Q 160 320 240 280 L 560 280 Q 640 320 640 410"/>
+    </g>
+
+    <!-- Top finial / shikhar -->
+    <path d="M 380 200 L 400 60 L 420 200 Z" fill="url(#pandalGold)"/>
+    <circle cx="400" cy="60" r="14" fill="#ffd34d"/>
+    <circle cx="400" cy="60" r="7" fill="#d35400"/>
+    <!-- Smaller finials -->
+    <path d="M 230 240 L 240 180 L 250 240 Z" fill="url(#pandalGold)"/>
+    <path d="M 550 240 L 560 180 L 570 240 Z" fill="url(#pandalGold)"/>
+
+    <!-- Central arched opening with light spilling out -->
+    <path d="M 280 850 L 280 600 Q 280 500 400 470 Q 520 500 520 600 L 520 850 Z" fill="url(#bulbGlow)"/>
+    <path d="M 280 850 L 280 600 Q 280 500 400 470 Q 520 500 520 600 L 520 850 Z" fill="none" stroke="url(#pandalGold)" stroke-width="6"/>
+
+    <!-- Inside the arch — silhouette of distant Bappa -->
+    <g transform="translate(400 720)" opacity="0.7">
+      <ellipse cx="0" cy="-30" rx="50" ry="40" fill="#d35400"/>
+      <path d="M -30 -65 L -20 -90 L 0 -100 L 20 -90 L 30 -65 Z" fill="#ffd34d"/>
+      <ellipse cx="0" cy="40" rx="70" ry="55" fill="#d35400"/>
+    </g>
+  </g>
+
+  <!-- String lights / bulbs along the arches -->
+  <g>
+    <!-- Outer arch bulbs -->
+    <g fill="url(#bulbGlow)">
+      <circle cx="130" cy="290" r="14"/>
+      <circle cx="155" cy="245" r="14"/>
+      <circle cx="195" cy="215" r="14"/>
+      <circle cx="240" cy="200" r="14"/>
+      <circle cx="290" cy="200" r="14"/>
+      <circle cx="340" cy="200" r="14"/>
+      <circle cx="400" cy="200" r="16"/>
+      <circle cx="460" cy="200" r="14"/>
+      <circle cx="510" cy="200" r="14"/>
+      <circle cx="560" cy="200" r="14"/>
+      <circle cx="605" cy="215" r="14"/>
+      <circle cx="645" cy="245" r="14"/>
+      <circle cx="670" cy="290" r="14"/>
+    </g>
+    <g fill="#ffd34d">
+      <circle cx="130" cy="290" r="4"/>
+      <circle cx="155" cy="245" r="4"/>
+      <circle cx="195" cy="215" r="4"/>
+      <circle cx="240" cy="200" r="4"/>
+      <circle cx="290" cy="200" r="4"/>
+      <circle cx="340" cy="200" r="4"/>
+      <circle cx="400" cy="200" r="5"/>
+      <circle cx="460" cy="200" r="4"/>
+      <circle cx="510" cy="200" r="4"/>
+      <circle cx="560" cy="200" r="4"/>
+      <circle cx="605" cy="215" r="4"/>
+      <circle cx="645" cy="245" r="4"/>
+      <circle cx="670" cy="290" r="4"/>
+    </g>
+
+    <!-- Vertical light strings -->
+    <g fill="#ffd34d">
+      <circle cx="100" cy="400" r="3"/><circle cx="100" cy="450" r="3"/><circle cx="100" cy="500" r="3"/><circle cx="100" cy="550" r="3"/><circle cx="100" cy="600" r="3"/><circle cx="100" cy="650" r="3"/><circle cx="100" cy="700" r="3"/><circle cx="100" cy="750" r="3"/>
+      <circle cx="700" cy="400" r="3"/><circle cx="700" cy="450" r="3"/><circle cx="700" cy="500" r="3"/><circle cx="700" cy="550" r="3"/><circle cx="700" cy="600" r="3"/><circle cx="700" cy="650" r="3"/><circle cx="700" cy="700" r="3"/><circle cx="700" cy="750" r="3"/>
+    </g>
+  </g>
+
+  <!-- Marigold garlands hanging from top arches -->
+  <g>
+    <path d="M 230 240 Q 400 320 570 240" stroke="#3a5028" stroke-width="2" fill="none"/>
+    <g fill="#ffd34d">
+      <circle cx="240" cy="248" r="7"/><circle cx="280" cy="270" r="7"/><circle cx="320" cy="288" r="7"/><circle cx="360" cy="300" r="7"/><circle cx="400" cy="305" r="8"/><circle cx="440" cy="300" r="7"/><circle cx="480" cy="288" r="7"/><circle cx="520" cy="270" r="7"/><circle cx="560" cy="248" r="7"/>
+    </g>
+    <g fill="#d35400">
+      <circle cx="260" cy="261" r="5"/><circle cx="300" cy="280" r="5"/><circle cx="340" cy="295" r="5"/><circle cx="380" cy="303" r="5"/><circle cx="420" cy="303" r="5"/><circle cx="460" cy="295" r="5"/><circle cx="500" cy="280" r="5"/><circle cx="540" cy="261" r="5"/>
+    </g>
+  </g>
+
+  <!-- Saffron pennants on top -->
+  <g>
+    <polygon points="240,180 260,180 250,200" fill="#d35400"/>
+    <polygon points="290,170 310,170 300,195" fill="#ffd34d"/>
+    <polygon points="340,165 360,165 350,195" fill="#6b1f1f"/>
+    <polygon points="440,165 460,165 450,195" fill="#d35400"/>
+    <polygon points="490,170 510,170 500,195" fill="#ffd34d"/>
+    <polygon points="540,180 560,180 550,200" fill="#6b1f1f"/>
+  </g>
+
+  <!-- Crowd silhouette at bottom -->
+  <g fill="#1a0e08">
+    <path d="M 0 1000 L 0 870
+      C 30 870 30 850 60 850 C 90 850 90 870 120 870
+      C 150 870 150 840 180 840 C 210 840 210 870 240 870
+      C 270 870 270 855 300 855 C 330 855 330 870 360 870
+      C 390 870 390 835 420 835 C 450 835 450 870 480 870
+      C 510 870 510 850 540 850 C 570 850 570 870 600 870
+      C 630 870 630 845 660 845 C 690 845 690 870 720 870
+      C 750 870 750 855 780 855 C 800 855 800 870 800 870
+      L 800 1000 Z" fill="#1a0e08"/>
+  </g>
+
+  <!-- Ground glow from pandal -->
+  <ellipse cx="400" cy="900" rx="320" ry="40" fill="url(#bulbGlow)" opacity="0.4"/>
+</svg>

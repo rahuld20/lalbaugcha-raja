@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 60" preserveAspectRatio="none" aria-hidden="true">
+  <line x1="0" y1="5" x2="1600" y2="5" stroke="#8b6f1f" stroke-width="1"/>
+  <g>
+    <polygon points="50,5 80,5 65,50" fill="#d35400"/>
+    <polygon points="120,5 150,5 135,50" fill="#ffd34d"/>
+    <polygon points="190,5 220,5 205,50" fill="#6b1f1f"/>
+    <polygon points="260,5 290,5 275,50" fill="#d35400"/>
+    <polygon points="330,5 360,5 345,50" fill="#ffd34d"/>
+    <polygon points="400,5 430,5 415,50" fill="#6b1f1f"/>
+    <polygon points="470,5 500,5 485,50" fill="#d35400"/>
+    <polygon points="540,5 570,5 555,50" fill="#ffd34d"/>
+    <polygon points="610,5 640,5 625,50" fill="#6b1f1f"/>
+    <polygon points="680,5 710,5 695,50" fill="#d35400"/>
+    <polygon points="750,5 780,5 765,50" fill="#ffd34d"/>
+    <polygon points="820,5 850,5 835,50" fill="#6b1f1f"/>
+    <polygon points="890,5 920,5 905,50" fill="#d35400"/>
+    <polygon points="960,5 990,5 975,50" fill="#ffd34d"/>
+    <polygon points="1030,5 1060,5 1045,50" fill="#6b1f1f"/>
+    <polygon points="1100,5 1130,5 1115,50" fill="#d35400"/>
+    <polygon points="1170,5 1200,5 1185,50" fill="#ffd34d"/>
+    <polygon points="1240,5 1270,5 1255,50" fill="#6b1f1f"/>
+    <polygon points="1310,5 1340,5 1325,50" fill="#d35400"/>
+    <polygon points="1380,5 1410,5 1395,50" fill="#ffd34d"/>
+    <polygon points="1450,5 1480,5 1465,50" fill="#6b1f1f"/>
+    <polygon points="1520,5 1550,5 1535,50" fill="#d35400"/>
+  </g>
+</svg>

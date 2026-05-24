@@ -1,0 +1,71 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lalbaugcha Raja//Utsav 2026//EN
+METHOD:PUBLISH
+X-WR-CALNAME:Lalbaugcha Raja Utsav 2026
+X-WR-TIMEZONE:Asia/Kolkata
+BEGIN:VEVENT
+UID:2026-09-14-installation@lalbaugcharaja.com
+DTSTAMP:20260914T110100
+DTSTART;TZID=Asia/Kolkata:20260914T110100
+DTEND;TZID=Asia/Kolkata:20260914T132300
+SUMMARY:Lalbaugcha Raja — Idol Installation (Pranapratishtha)
+LOCATION:Lalbaugcha Raja Sarvajanik Ganeshotsav Mandal, Lalbaug, Mumbai
+DESCRIPTION:92nd Ganeshotsav begins. Idol installation between 11:01 AM and 1:23 PM.
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-09-14-kakad@lalbaugcharaja.com
+DTSTAMP:20260915T050000
+DTSTART;TZID=Asia/Kolkata:20260915T050000
+DTEND;TZID=Asia/Kolkata:20260915T053000
+RRULE:FREQ=DAILY;COUNT=11
+SUMMARY:Kakad / Mangala Aarti — Lalbaugcha Raja
+LOCATION:Lalbaugcha Raja, Lalbaug, Mumbai
+DESCRIPTION:Daily first aarti during utsav (5:00 AM).
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-09-14-morning@lalbaugcharaja.com
+DTSTAMP:20260915T070000
+DTSTART;TZID=Asia/Kolkata:20260915T070000
+DTEND;TZID=Asia/Kolkata:20260915T073000
+RRULE:FREQ=DAILY;COUNT=11
+SUMMARY:Morning Aarti — Lalbaugcha Raja
+LOCATION:Lalbaugcha Raja, Lalbaug, Mumbai
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-09-14-noon@lalbaugcharaja.com
+DTSTAMP:20260915T120000
+DTSTART;TZID=Asia/Kolkata:20260915T120000
+DTEND;TZID=Asia/Kolkata:20260915T123000
+RRULE:FREQ=DAILY;COUNT=11
+SUMMARY:Madhyahna Aarti — Lalbaugcha Raja
+LOCATION:Lalbaugcha Raja, Lalbaug, Mumbai
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-09-14-evening@lalbaugcharaja.com
+DTSTAMP:20260915T193000
+DTSTART;TZID=Asia/Kolkata:20260915T193000
+DTEND;TZID=Asia/Kolkata:20260915T200000
+RRULE:FREQ=DAILY;COUNT=11
+SUMMARY:Sandhya Aarti — Lalbaugcha Raja
+LOCATION:Lalbaugcha Raja, Lalbaug, Mumbai
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-09-14-shej@lalbaugcharaja.com
+DTSTAMP:20260915T223000
+DTSTART;TZID=Asia/Kolkata:20260915T223000
+DTEND;TZID=Asia/Kolkata:20260915T230000
+RRULE:FREQ=DAILY;COUNT=11
+SUMMARY:Shej Aarti — Lalbaugcha Raja
+LOCATION:Lalbaugcha Raja, Lalbaug, Mumbai
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-09-25-visarjan@lalbaugcharaja.com
+DTSTAMP:20260925T060000
+DTSTART;TZID=Asia/Kolkata:20260925T060000
+DTEND;TZID=Asia/Kolkata:20260925T235900
+SUMMARY:Anant Chaturdashi — Visarjan
+LOCATION:Lalbaug to Girgaon Chowpatty, Mumbai
+DESCRIPTION:Visarjan procession to Girgaon Chowpatty. 36-hour journey.
+END:VEVENT
+END:VCALENDAR

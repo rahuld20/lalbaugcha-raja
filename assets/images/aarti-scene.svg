@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" aria-hidden="true">
+  <defs>
+    <radialGradient id="aartiGlow" cx="0.5" cy="0.5" r="0.6">
+      <stop offset="0" stop-color="#fff8dc" stop-opacity="1"/>
+      <stop offset="0.2" stop-color="#ffd34d" stop-opacity="0.9"/>
+      <stop offset="0.5" stop-color="#d35400" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#1a0e08" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="diyaFlame" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#fff8dc"/>
+      <stop offset="0.3" stop-color="#ffd34d"/>
+      <stop offset="0.7" stop-color="#d35400"/>
+      <stop offset="1" stop-color="#d35400" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="brassLamp" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#c9a04a"/>
+      <stop offset="1" stop-color="#6b4f1f"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="#1a0e08"/>
+  <ellipse cx="400" cy="500" rx="500" ry="400" fill="url(#aartiGlow)"/>
+
+  <!-- Smoke wisps -->
+  <g fill="#3a2814" opacity="0.4">
+    <path d="M 200 600 Q 220 400 180 200 Q 190 300 200 600 Z"/>
+    <path d="M 600 600 Q 580 400 620 200 Q 610 300 600 600 Z"/>
+    <path d="M 380 700 Q 400 500 370 300 Q 380 400 380 700 Z" opacity="0.3"/>
+  </g>
+
+  <!-- Center large brass aarti diya (with five wicks) -->
+  <g transform="translate(400 500)">
+    <!-- Lamp body -->
+    <path d="M -100 30 Q 0 100 100 30 L 80 50 Q 0 80 -80 50 Z" fill="url(#brassLamp)"/>
+    <ellipse cx="0" cy="32" rx="100" ry="20" fill="#8b6f1f"/>
+    <ellipse cx="0" cy="20" rx="90" ry="14" fill="#c9a04a"/>
+    <!-- Handle -->
+    <path d="M 0 30 Q 0 -30 0 -80 Q 30 -90 30 -130" stroke="url(#brassLamp)" stroke-width="6" fill="none"/>
+    <circle cx="30" cy="-130" r="10" fill="url(#brassLamp)"/>
+
+    <!-- Five wicks with flames -->
+    <g>
+      <ellipse cx="-70" cy="10" rx="6" ry="3" fill="#1a0e08"/>
+      <ellipse cx="-70" cy="-20" rx="12" ry="22" fill="url(#diyaFlame)"/>
+      <ellipse cx="-70" cy="-25" rx="3" ry="10" fill="#fff8dc"/>
+
+      <ellipse cx="-35" cy="15" rx="6" ry="3" fill="#1a0e08"/>
+      <ellipse cx="-35" cy="-15" rx="14" ry="26" fill="url(#diyaFlame)"/>
+      <ellipse cx="-35" cy="-22" rx="4" ry="12" fill="#fff8dc"/>
+
+      <ellipse cx="0" cy="18" rx="6" ry="3" fill="#1a0e08"/>
+      <ellipse cx="0" cy="-15" rx="16" ry="32" fill="url(#diyaFlame)"/>
+      <ellipse cx="0" cy="-22" rx="5" ry="15" fill="#fff8dc"/>
+
+      <ellipse cx="35" cy="15" rx="6" ry="3" fill="#1a0e08"/>
+      <ellipse cx="35" cy="-15" rx="14" ry="26" fill="url(#diyaFlame)"/>
+      <ellipse cx="35" cy="-22" rx="4" ry="12" fill="#fff8dc"/>
+
+      <ellipse cx="70" cy="10" rx="6" ry="3" fill="#1a0e08"/>
+      <ellipse cx="70" cy="-20" rx="12" ry="22" fill="url(#diyaFlame)"/>
+      <ellipse cx="70" cy="-25" rx="3" ry="10" fill="#fff8dc"/>
+    </g>
+  </g>
+
+  <!-- Smaller diyas around -->
+  <g>
+    <g transform="translate(180 700)">
+      <ellipse cx="0" cy="0" rx="22" ry="8" fill="url(#brassLamp)"/>
+      <ellipse cx="0" cy="-15" rx="6" ry="14" fill="url(#diyaFlame)"/>
+    </g>
+    <g transform="translate(620 700)">
+      <ellipse cx="0" cy="0" rx="22" ry="8" fill="url(#brassLamp)"/>
+      <ellipse cx="0" cy="-15" rx="6" ry="14" fill="url(#diyaFlame)"/>
+    </g>
+    <g transform="translate(300 750)">
+      <ellipse cx="0" cy="0" rx="20" ry="7" fill="url(#brassLamp)"/>
+      <ellipse cx="0" cy="-13" rx="5" ry="11" fill="url(#diyaFlame)"/>
+    </g>
+    <g transform="translate(500 750)">
+      <ellipse cx="0" cy="0" rx="20" ry="7" fill="url(#brassLamp)"/>
+      <ellipse cx="0" cy="-13" rx="5" ry="11" fill="url(#diyaFlame)"/>
+    </g>
+  </g>
+
+  <!-- Hands holding aarti (silhouette) -->
+  <g fill="#1a0e08">
+    <path d="M 280 600 Q 310 580 360 590 L 380 620 Q 360 640 320 635 Q 290 625 280 600 Z" opacity="0.85"/>
+    <path d="M 520 600 Q 490 580 440 590 L 420 620 Q 440 640 480 635 Q 510 625 520 600 Z" opacity="0.85"/>
+  </g>
+
+  <!-- Flower petals/marigold scattered -->
+  <g fill="#ffd34d" opacity="0.8">
+    <circle cx="150" cy="800" r="5"/>
+    <circle cx="220" cy="850" r="5"/>
+    <circle cx="280" cy="820" r="4"/>
+    <circle cx="350" cy="870" r="5"/>
+    <circle cx="430" cy="850" r="4"/>
+    <circle cx="500" cy="880" r="5"/>
+    <circle cx="580" cy="830" r="4"/>
+    <circle cx="650" cy="860" r="5"/>
+  </g>
+  <g fill="#d35400" opacity="0.7">
+    <circle cx="180" cy="820" r="4"/>
+    <circle cx="250" cy="870" r="4"/>
+    <circle cx="320" cy="840" r="4"/>
+    <circle cx="400" cy="890" r="4"/>
+    <circle cx="470" cy="860" r="4"/>
+    <circle cx="550" cy="850" r="4"/>
+    <circle cx="620" cy="880" r="4"/>
+  </g>
+</svg>

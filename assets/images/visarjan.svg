@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" aria-hidden="true">
+  <defs>
+    <linearGradient id="sky" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#6b1f1f"/>
+      <stop offset="0.5" stop-color="#d35400"/>
+      <stop offset="1" stop-color="#f5a623"/>
+    </linearGradient>
+    <linearGradient id="sea" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#1a3a5c"/>
+      <stop offset="1" stop-color="#0a1f3a"/>
+    </linearGradient>
+    <linearGradient id="reflection" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#ffd34d" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#ffd34d" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <!-- Sky -->
+  <rect width="800" height="600" fill="url(#sky)"/>
+  <!-- Sun -->
+  <circle cx="400" cy="550" r="80" fill="#ffd34d" opacity="0.9"/>
+  <circle cx="400" cy="550" r="120" fill="url(#reflection)"/>
+  <!-- Sea -->
+  <rect y="600" width="800" height="400" fill="url(#sea)"/>
+  <!-- Sun reflection on sea -->
+  <path d="M 380 600 L 420 600 L 480 1000 L 320 1000 Z" fill="url(#reflection)"/>
+
+  <!-- Wave ripples -->
+  <g stroke="#ffd34d" stroke-width="1" fill="none" opacity="0.5">
+    <path d="M 0 700 Q 200 695 400 700 T 800 700"/>
+    <path d="M 0 750 Q 200 745 400 750 T 800 750"/>
+    <path d="M 0 800 Q 200 795 400 800 T 800 800"/>
+    <path d="M 0 860 Q 200 855 400 860 T 800 860"/>
+    <path d="M 0 920 Q 200 915 400 920 T 800 920"/>
+  </g>
+
+  <!-- Procession truck silhouette being lowered into water -->
+  <g>
+    <rect x="280" y="500" width="240" height="160" fill="#6b1f1f"/>
+    <path d="M 270 500 L 530 500 L 510 460 L 290 460 Z" fill="#8b3a14"/>
+    <!-- Bappa silhouette on truck -->
+    <g transform="translate(400 520)">
+      <ellipse cx="0" cy="0" rx="60" ry="50" fill="#d35400"/>
+      <path d="M -35 -40 L -25 -70 L -10 -78 L 0 -85 L 10 -78 L 25 -70 L 35 -40 Z" fill="#ffd34d"/>
+      <circle cx="0" cy="-78" r="6" fill="#ffd34d"/>
+      <ellipse cx="0" cy="80" rx="80" ry="55" fill="#d35400"/>
+      <!-- Trunk -->
+      <path d="M 0 30 Q -10 60 10 80 Q 30 95 20 115" stroke="#d35400" stroke-width="12" fill="none"/>
+    </g>
+    <!-- Garlands on truck -->
+    <g fill="#ffd34d">
+      <circle cx="295" cy="510" r="5"/><circle cx="320" cy="520" r="5"/><circle cx="345" cy="525" r="5"/><circle cx="455" cy="525" r="5"/><circle cx="480" cy="520" r="5"/><circle cx="505" cy="510" r="5"/>
+    </g>
+  </g>
+
+  <!-- Crowd silhouettes on shore -->
+  <g fill="#1a0e08" opacity="0.85">
+    <ellipse cx="50" cy="780" rx="25" ry="50"/><circle cx="50" cy="740" r="14"/>
+    <ellipse cx="100" cy="790" rx="22" ry="45"/><circle cx="100" cy="755" r="13"/>
+    <ellipse cx="145" cy="785" rx="24" ry="48"/><circle cx="145" cy="748" r="14"/>
+    <ellipse cx="195" cy="795" rx="22" ry="42"/><circle cx="195" cy="763" r="12"/>
+    <ellipse cx="240" cy="790" rx="25" ry="48"/><circle cx="240" cy="752" r="14"/>
+    <!-- Right side -->
+    <ellipse cx="560" cy="790" rx="22" ry="48"/><circle cx="560" cy="752" r="13"/>
+    <ellipse cx="610" cy="795" rx="25" ry="45"/><circle cx="610" cy="760" r="14"/>
+    <ellipse cx="660" cy="785" rx="22" ry="48"/><circle cx="660" cy="748" r="13"/>
+    <ellipse cx="710" cy="790" rx="25" ry="45"/><circle cx="710" cy="755" r="14"/>
+    <ellipse cx="755" cy="785" rx="22" ry="48"/><circle cx="755" cy="748" r="13"/>
+  </g>
+
+  <!-- Petals floating on water -->
+  <g fill="#ffd34d" opacity="0.7">
+    <circle cx="150" cy="780" r="3"/>
+    <circle cx="180" cy="820" r="2"/>
+    <circle cx="220" cy="860" r="3"/>
+    <circle cx="600" cy="800" r="2"/>
+    <circle cx="650" cy="850" r="3"/>
+    <circle cx="700" cy="830" r="2"/>
+  </g>
+</svg>

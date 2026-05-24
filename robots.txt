@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /research/
+
+Sitemap: https://lalbaugcha-raja-tribute.local/sitemap.xml

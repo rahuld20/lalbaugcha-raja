@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 80" aria-hidden="true">
+  <defs>
+    <radialGradient id="flame" cx="0.5" cy="0.6" r="0.5">
+      <stop offset="0" stop-color="#fff8dc"/>
+      <stop offset="0.4" stop-color="#ffd34d"/>
+      <stop offset="1" stop-color="#d35400" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="brass" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#c9a04a"/>
+      <stop offset="1" stop-color="#6b4f1f"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="30" cy="30" rx="22" ry="9" fill="url(#flame)"/>
+  <path d="M28 50 Q 28 30 30 22 Q 32 30 32 50 Z" fill="#ffd34d"/>
+  <path d="M30 22 Q 30 30 30 50" stroke="#fff8dc" stroke-width="1" fill="none" opacity="0.7"/>
+  <path d="M10 55 Q 30 75 50 55 L 45 65 Q 30 72 15 65 Z" fill="url(#brass)"/>
+  <ellipse cx="30" cy="55" rx="20" ry="5" fill="#8b6f1f"/>
+</svg>

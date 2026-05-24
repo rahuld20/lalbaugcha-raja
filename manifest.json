@@ -1,0 +1,26 @@
+{
+  "name": "Lalbaugcha Raja — Sarvajanik Ganeshotsav Mandal",
+  "short_name": "Lalbaugcha Raja",
+  "description": "Mumbai's Navsacha Ganpati. Since 1934. Plan your darshan, watch live, support the seva.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#1a0e08",
+  "theme_color": "#d35400",
+  "icons": [
+    {
+      "src": "/assets/images/official-logo.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/images/official-logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "lang": "en-IN",
+  "categories": ["religion", "travel", "culture"]
+}
